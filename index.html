@@ -90,8 +90,8 @@
 
         .alphabet-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
-            gap: 16px; width: 100%; max-width: 700px; z-index: 10;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px; width: 100%; max-width: 420px; z-index: 10;
         }
 
         .letter-btn {
@@ -240,7 +240,6 @@
     </div>
 
     <script>
-        // الحروف العربية مع كلمات وصور مناسبة
         const alphabet = [
             { char: 'أ', sub: 'ألف', word: 'أسد', color: '#FF3B30', img: 'https://cdn-icons-png.flaticon.com/128/12541/12541334.png', l1: '', w: '' },
             { char: 'ب', sub: 'باء', word: 'بطة', color: '#34C759', img: 'https://cdn-icons-png.flaticon.com/128/2986/2986492.png', l1: '', w: '' },
@@ -272,7 +271,6 @@
             { char: 'ي', sub: 'ياء', word: 'يمامة', color: '#007AFF', img: 'https://cdn-icons-png.flaticon.com/128/2986/2986495.png', l1: '', w: '' },
         ];
 
-        // الحروف الطائرة في الخلفية
         const bgContainer = document.getElementById('bgLetters');
         const colors = ['#FF3B30', '#34C759', '#007AFF', '#FF2D55', '#FF9500', '#AF52DE'];
         const arabicLetters = ['أ','ب','ت','ث','ج','ح','خ','د','ذ','ر','ز','س','ش','ص','ض','ط','ع','غ','ف','ق','ك','ل','م','ن','و','ي'];
